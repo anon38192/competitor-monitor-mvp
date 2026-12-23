@@ -1,0 +1,30 @@
+{
+  "vendor": "Свет Демо",
+  "currency": "RUB",
+  "day": "2026-12-23",
+  "time": "09:00+03:00",
+  "available": true,
+  "items": [
+    {
+      "sku": "L12",
+      "name": "Лампа",
+      "variant": "12 Вт",
+      "price": 1200,
+      "stock": true
+    },
+    {
+      "sku": "L09",
+      "name": "Лампа",
+      "variant": "9 Вт",
+      "price": 1100,
+      "stock": false
+    },
+    {
+      "sku": "K10",
+      "name": "Кабель",
+      "variant": "1 м",
+      "price": 400,
+      "stock": true
+    }
+  ]
+}

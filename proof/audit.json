@@ -1,0 +1,93 @@
+{
+  "synthetic": true,
+  "sources": [
+    {
+      "vendor": "Свет Демо",
+      "currency": "RUB",
+      "day": "2026-12-22",
+      "time": "09:00+03:00",
+      "available": true,
+      "sha256": "e0927a8b3c9b7da4cb2c3cce7665301b4d3f83fc16d877d7ed16491283c30722"
+    },
+    {
+      "vendor": "Свет Демо",
+      "currency": "RUB",
+      "day": "2026-12-23",
+      "time": "09:00+03:00",
+      "available": true,
+      "sha256": "b6dfdff2fb50a007ff9774f4c06ddcf07dbacc67eb472872cb9666bd28d923d6"
+    }
+  ],
+  "rows": [
+    {
+      "sku": "L12",
+      "before": {
+        "sku": "L12",
+        "name": "Лампа",
+        "variant": "12 Вт",
+        "price": 1500,
+        "stock": true
+      },
+      "after": {
+        "sku": "L12",
+        "name": "Лампа",
+        "variant": "12 Вт",
+        "price": 1200,
+        "stock": true
+      },
+      "delta": -300,
+      "state": "drop"
+    },
+    {
+      "sku": "L09",
+      "before": {
+        "sku": "L09",
+        "name": "Лампа",
+        "variant": "9 Вт",
+        "price": 1100,
+        "stock": true
+      },
+      "after": {
+        "sku": "L09",
+        "name": "Лампа",
+        "variant": "9 Вт",
+        "price": 1100,
+        "stock": false
+      },
+      "delta": 0,
+      "state": "out"
+    },
+    {
+      "sku": "S01",
+      "before": {
+        "sku": "S01",
+        "name": "Светильник",
+        "variant": "Белый",
+        "price": 3400,
+        "stock": true
+      },
+      "after": null,
+      "delta": null,
+      "state": "missing"
+    },
+    {
+      "sku": "K10",
+      "before": {
+        "sku": "K10",
+        "name": "Кабель",
+        "variant": "1 м",
+        "price": 400,
+        "stock": true
+      },
+      "after": {
+        "sku": "K10",
+        "name": "Кабель",
+        "variant": "1 м",
+        "price": 400,
+        "stock": true
+      },
+      "delta": 0,
+      "state": "same"
+    }
+  ]
+}
